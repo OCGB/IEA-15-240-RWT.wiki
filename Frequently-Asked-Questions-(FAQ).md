@@ -19,6 +19,14 @@ Also available is a [validation report](https://www.orcina.com/wp-content/upload
 </details>
 
 <details>
+<summary><b><i>Is Flexcom supported?</i></b></summary>
+
+The Flexcom developers have built a numerical model of the 15-MW reference turbine, in standalone form supported by a tower only, and a floating version supported by the UMaine VolturnUS-S reference semi-submersible. Documentation for the model is available from the Flexcom website under [Example L04](https://flexcom.fea.solutions/l04---umaine-volturnus-s-iea15.html), which includes a [validation](https://flexcom.fea.solutions/turbine-performance-test.html) section examining the turbine’s aeroelastic response to steady wind cases and benchmarks Flexcom results against OpenFAST. The Flexcom model, including all the input files, and sample results in plot and Excel format, are [publicly available](https://downloads.fea.solutions/flexcom/PublicModels/Example%20L04%20-%20IEA%2015MW%20RWT.zip). Results database files are not included for size reasons, but these may easily be recreated if you have an active Flexcom licence. If you do not have access to a Flexcom licence, you may still examine the model and sample results by installing the Flexcom [demo](https://downloads.fea.solutions/flexcom/latestversion.html) version. New users may find it helpful to watch some introductory [tutorial videos](https://flexcom.fea.solutions/tutorial-videos.html) on Flexcom.
+
+</details>
+
+
+<details>
 <summary><b><i>Is fatigue accounted for</i></b></summary>
 
 No detailed fatigue load analysis was performed in the report.  We also do not have plans or the resources to add that at this time.  As a conservative baseline, we expect the fatigue performance to be fair, but certainly not optimized, whether looking at the blades, tower, monopile, or other components.
@@ -191,4 +199,3 @@ Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 Floating [report](https://www.nrel.gov/docs/fy20osti/76773.pdf)
 - Table 4 entry (4,2) for (Roll,Sway) should be equal to entry (2,4) for (Sway,Roll) = 1.010E+08
 - On page 12, the density of salt water should be 1,025 kg/m^3, not 1,250 as written.
-
